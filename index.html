@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Trzy bloki - przykładowa strona</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f7f7f7;
+            margin: 20px;
+        }
+
+        .blok1,
+        .blok2,
+        .blok3 {
+            padding: 15px;
+            margin: 10px;
+            border-radius: 4px;
+        }
+
+
+        .blok1 {
+            background: lightcoral;
+            color: black;
+            border: 3px solid darkred;
+        }
+
+
+        .blok2 {
+            background: #3498db;
+            color: #ffffff;
+            border: 3px dashed #1f618d;
+        }
+
+        .blok3 {
+            background: rgba(46, 204, 113, 0.95);
+            color: rgb(0, 30, 10);
+            border: 3px double rgb(0, 0, 0);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="blok1">
+        <h2>Sekcja 1</h2>
+        <p>To jest przykładowy akapit w pierwszym bloku. Zawiera co najmniej jedno pełne zdanie i ma wyraźny kontrast z
+            tłem.</p>
+    </div>
+
+    <div class="blok2">
+        <h2>Sekcja 2</h2>
+        <p>Drugi blok pokazuje użycie koloru w zapisie HEX oraz obramowania w stylu przerywanym (dashed).</p>
+    </div>
+
+    <div class="blok3">
+        <h2>Sekcja 3</h2>
+        <p>Trzeci blok wykorzystuje zapis koloru RGBA oraz osobne obramowanie o innym kolorze niż tło sekcji.</p>
+    </div>
+
+</body>
+
+</html>
